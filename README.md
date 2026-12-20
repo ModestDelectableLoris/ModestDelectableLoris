@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm ModestDelectableLoris 🌙
 
-<!--
-**ModestDelectableLoris/ModestDelectableLoris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · Julia
 
-Here are some ideas to get you started:
+> Security engineer · Estonian native, Hebrew speaker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I'm into
+
+- distributed systems
+- side projects
+- performance
+
+### Off-screen
+
+- Big on fishing
+- Collecting hobbies faster than time
+
+### Things I build with
+
+- TypeScript, React & Node.js, TypeScript & React, C, Haskell, Kotlin & Android
+
+### Fun fact
+
+- ⚡ I enjoy reading other people's dotfiles.
